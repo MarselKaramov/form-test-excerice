@@ -1,0 +1,24 @@
+.input {
+    width: 100%;
+    max-width: 376px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid var(--gray);
+    background-color: var(--form-color);
+    color: var(--text);
+}
+
+.input::placeholder {
+    color: var(--gray);
+}
+
+.input:hover {
+    border-color: #d1d5db;
+}
+
+.input:focus-visible {
+    outline: none;
+    border-color: var(--blue); /* blue */
+    /* box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.25); */
+}

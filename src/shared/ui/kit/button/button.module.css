@@ -1,0 +1,30 @@
+.button {
+    width: 100%;
+    max-width: 376px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--blue);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 120ms ease, transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.button:hover {
+    opacity: 0.8;
+    transition: all 0.2s ease-in;
+}
+
+.button:disabled {
+    opacity: 100%;
+    border: solid var(--gray);
+    color: var(--gray);
+    background-color: var(--bg);
+    cursor: not-allowed;
+    pointer-events: none;
+}

@@ -1,0 +1,19 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import path from 'node:path';
+
+// // __dirname не определён в ESM. Восстанавливаем его для корректной работы alias путей.
+// const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// https://vite.dev/config/
+export default defineConfig({
+    plugins: [react()],
+    resolve: {
+        alias: {
+            '@': path.resolve(__dirname, 'src'),
+            '@app': path.resolve(__dirname, 'src/app'),
+            '@features': path.resolve(__dirname, 'src/features'),
+            '@shared': path.resolve(__dirname, 'src/shared'),
+        },
+    },
+});
